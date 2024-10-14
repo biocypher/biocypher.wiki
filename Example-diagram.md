@@ -1,4 +1,5 @@
-Let's use mermaid diagrams if possible; only if not possible with mermaid, we go to .drawio.svg files.
+Let's use mermaid diagrams if possible; only if not possible with mermaid, we go
+to .drawio.svg files.
 
 Example:
 
@@ -19,3 +20,8 @@ sequenceDiagram
     VectorDatabaseAgent ->> VectorDatabaseAgent: summarise (optional)
     VectorDatabaseAgent ->> User/Primary Agent: return results
 ```
+
+If not possible, we link to a .drawio.svg file (in this case, in
+`diagrams/write_mode.drawio.svg`):
+
+![Write mode architecture](./diagrams/write_mode.drawio.svg)
