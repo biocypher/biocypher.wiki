@@ -6,8 +6,7 @@ If you are looking for the user documentation, please go [here](https://biocyphe
 ### BioCypher's Architecture
 
 * [Legacy diagrams](https://github.com/biocypher/biocypher/wiki/Legacy-diagrams)
-* Migration plan
-    * [Migration Architecture](https://github.com/user-attachments/assets/9efafe8c-0f3a-42a7-858f-1ccde6ee866e)
+* [Migration plan](https://github.com/biocypher/biocypher/wiki/Migration-plan)
 * Adapter Components
     * [Example diagram](https://github.com/biocypher/biocypher/wiki/Example-diagram) 
 * Output Components
