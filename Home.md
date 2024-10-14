@@ -1,9 +1,9 @@
-# Welcome to the BioCypher developer wiki!
+## Welcome to the BioCypher developer wiki!
 
 If you are looking for the user documentation, please go [here](https://biocypher.org). This wiki is used to discuss and document development of the BioCypher package.
 
 ## Developer Documentation
-* BioCypher's Architecture
+### BioCypher's Architecture
     * Legacy diagrams
         * [Integration Omnipath and pypath](https://github.com/user-attachments/assets/dda12d69-8ff9-4423-9ad3-02351704f7e3)
         * [Omnipath Architecture](https://github.com/user-attachments/assets/866cd6e6-d2ba-48c9-aa6b-34724678b1d4)
